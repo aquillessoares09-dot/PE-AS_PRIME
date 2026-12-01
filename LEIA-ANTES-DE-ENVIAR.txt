@@ -1,0 +1,18 @@
+PEÇAS PRIME - PACOTE PARA INFINITYFREE
+
+1. No File Manager, abra htdocs.
+2. Envie o CONTEÚDO deste ZIP diretamente para htdocs (não crie uma pasta pecas-prime dentro de htdocs).
+3. No painel InfinityFree > MySQL Databases, crie um banco e copie os dados exibidos.
+4. Edite config.php e substitua os quatro campos PREENCHA_* pelos dados do seu banco:
+   - host MySQL
+   - nome do banco
+   - usuário do banco
+   - senha do banco
+5. No phpMyAdmin do InfinityFree, selecione o banco criado e importe o arquivo pecas-prime-infinityfree.sql.
+6. Não envie arquivos .sql para htdocs; importe-os pelo phpMyAdmin e mantenha-os fora da pasta pública.
+
+IMPORTANTE:
+- O pacote não contém os arquivos SQL dentro da pasta pública.
+- Use o SQL limpo fornecido separadamente para uma instalação nova.
+- O dump pecas_prime.sql original contém registros de usuários, contato/endereço e pedidos antigos. Não o publique nem o importe em um site público sem revisar e remover esses dados.
+- Não compartilhe a senha do banco em mensagens ou capturas de tela.
